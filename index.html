@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>شاركنا تجربتك | توفانا</title>
+
+    <link rel="stylesheet" href="review.css">
+</head>
+
+<body>
+
+    <!-- خلفية زخرفية -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="review-container">
+
+        <!-- الهيدر -->
+        <header class="review-header">
+
+            <div class="brand">
+                <div class="brand-mark">T</div>
+
+                <div>
+                    <span class="brand-name">TUVANA</span>
+                    <span class="brand-subtitle">Hotel Apartments & Suites</span>
+                </div>
+            </div>
+
+            <div class="secure-badge">
+                <span>✦</span>
+                تجربة خاصة وآمنة
+            </div>
+
+        </header>
+
+
+        <!-- المحتوى الرئيسي -->
+        <section class="hero-section">
+
+            <div class="hero-label">
+                GUEST EXPERIENCE
+            </div>
+
+            <h1>
+                نبي نسمع
+                <span>تجربتك</span>
+            </h1>
+
+            <p>
+                إقامتك تهمنا، ورأيك يساعدنا على تقديم تجربة أفضل
+                لكل نزيل يزور توفانا.
+            </p>
+
+        </section>
+
+
+        <!-- البوت -->
+        <section class="assistant-card">
+
+            <div class="assistant-header">
+
+                <div class="assistant-avatar">
+                    ✦
+                </div>
+
+                <div>
+                    <strong>مساعد تجربة النزيل</strong>
+                    <span>متواجد لمساعدتك</span>
+                </div>
+
+                <div class="online-dot"></div>
+
+            </div>
+
+
+            <div class="chat-box" id="chatBox">
+
+                <div class="message bot-message">
+                    أهلًا بك في توفانا 🤍
+                    <br><br>
+                    أنا مساعد تجربة النزيل، وبساعدك في تسجيل تقييمك
+                    بطريقة بسيطة وسريعة.
+                </div>
+
+                <div class="message bot-message">
+                    أول شيء...
+                    <br>
+                    <strong>كيف كانت إقامتك بشكل عام؟</strong>
+                </div>
+
+            </div>
+
+
+            <div class="chat-options" id="chatOptions">
+
+                <button onclick="selectOverall('excellent')">
+                    ⭐ ممتازة
+                </button>
+
+                <button onclick="selectOverall('good')">
+                    😊 جيدة
+                </button>
+
+                <button onclick="selectOverall('average')">
+                    😐 متوسطة
+                </button>
+
+                <button onclick="selectOverall('bad')">
+                    ☹️ تحتاج تحسين
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- نموذج التقييم -->
+        <section class="evaluation-card" id="evaluationCard">
+
+            <div class="section-title">
+
+                <span>01</span>
+
+                <div>
+                    <small>YOUR EXPERIENCE</small>
+                    <h2>قيّم تفاصيل إقامتك</h2>
+                </div>
+
+            </div>
+
+
+            <div class="rating-list">
+
+                <div class="rating-row">
+
+                    <div>
+                        <strong>نظافة الوحدة</strong>
+                        <span>كيف كانت النظافة والترتيب؟</span>
+                    </div>
+
+                    <div class="stars" data-rating="cleanliness">
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                    </div>
+
+                </div>
+
+
+                <div class="rating-row">
+
+                    <div>
+                        <strong>راحة الوحدة</strong>
+                        <span>السرير، الأثاث، والراحة العامة</span>
+                    </div>
+
+                    <div class="stars" data-rating="comfort">
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                    </div>
+
+                </div>
+
+
+                <div class="rating-row">
+
+                    <div>
+                        <strong>تعامل الموظفين</strong>
+                        <span>الاستقبال وسرعة التعامل</span>
+                    </div>
+
+                    <div class="stars" data-rating="staff">
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                    </div>
+
+                </div>
+
+
+                <div class="rating-row">
+
+                    <div>
+                        <strong>سرعة الخدمة</strong>
+                        <span>الاستجابة للطلبات والمساعدة</span>
+                    </div>
+
+                    <div class="stars" data-rating="service">
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                    </div>
+
+                </div>
+
+
+                <div class="rating-row">
+
+                    <div>
+                        <strong>القيمة مقابل السعر</strong>
+                        <span>هل كانت الإقامة تستحق السعر؟</span>
+                    </div>
+
+                    <div class="stars" data-rating="value">
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                        <button>★</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- الملاحظات -->
+        <section class="feedback-card">
+
+            <div class="section-title">
+
+                <span>02</span>
+
+                <div>
+                    <small>YOUR VOICE</small>
+                    <h2>شاركنا رأيك</h2>
+                </div>
+
+            </div>
+
+
+            <label>
+                وش أكثر شيء أعجبك في إقامتك؟
+            </label>
+
+            <textarea
+                id="liked"
+                placeholder="اكتب لنا تجربتك الجميلة..."
+            ></textarea>
+
+
+            <label>
+                وش الشيء اللي تتمنى نحسّنه؟
+            </label>
+
+            <textarea
+                id="improvement"
+                placeholder="أي ملاحظة منك تهمنا..."
+            ></textarea>
+
+        </section>
+
+
+        <!-- التواصل -->
+        <section class="contact-card">
+
+            <div class="section-title">
+
+                <span>03</span>
+
+                <div>
+                    <small>FOLLOW UP</small>
+                    <h2>هل ترغب بالتواصل معك؟</h2>
+                </div>
+
+            </div>
+
+
+            <p class="contact-description">
+                إذا كانت لديك ملاحظة تحتاج إلى متابعة، يسعدنا التواصل معك.
+            </p>
+
+
+            <div class="contact-options">
+
+                <button
+                    class="contact-choice"
+                    onclick="chooseContact(true)"
+                    id="contactYes"
+                >
+                    نعم، تواصلوا معي
+                </button>
+
+                <button
+                    class="contact-choice"
+                    onclick="chooseContact(false)"
+                    id="contactNo"
+                >
+                    لا، شكرًا
+                </button>
+
+            </div>
+
+
+            <div class="personal-info" id="personalInfo">
+
+                <input
+                    type="text"
+                    id="guestName"
+                    placeholder="الاسم"
+                >
+
+                <input
+                    type="tel"
+                    id="guestPhone"
+                    placeholder="رقم الجوال"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- زر الإرسال -->
+        <section class="submit-section">
+            <button class="submit-button" onclick="submitReview()">
+
+                <span>إرسال التقييم</span>
+
+                <span class="arrow">
+                    ←
+                </span>
+
+            </button>
+
+            <p>
+                تقييمك يستخدم لتحسين تجربة النزلاء في توفانا.
+            </p>
+
+        </section>
+
+
+        <!-- التوقيع -->
+        <footer class="review-footer">
+
+            <div class="footer-line"></div>
+
+            <div class="manager-profile">
+
+                <div class="manager-avatar">
+                    أ
+                </div>
+
+                <div>
+
+                    <span>متابعة تجربة النزيل</span>
+
+                    <strong>
+                        أميرة العبيدي
+                    </strong>
+
+                    <small>
+                        مسؤولة متابعة تجربة النزلاء
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-brand">
+                TUVANA
+                <span>✦</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+
+    <!-- صفحة النجاح -->
+    <div class="success-screen" id="successScreen">
+
+        <div class="success-box">
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <span class="success-small">
+                TUVANA GUEST EXPERIENCE
+            </span>
+
+            <h2>
+                شكرًا لك 🤍
+            </h2>
+
+            <p>
+                تم استلام تقييمك بنجاح.
+                <br>
+                ملاحظتك وصلت إلى فريق توفانا.
+            </p>
+
+            <div class="success-signature">
+
+                <span>متابعة تجربة النزيل</span>
+
+                <strong>
+                    أميرة العبيدي
+                </strong>
+
+            </div>
+
+            <button onclick="closeSuccess()">
+                العودة
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="review.js"></script>
+
+</body>
+</html>
